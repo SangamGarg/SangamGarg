@@ -1,6 +1,6 @@
 ![logo](https://github.com/SangamGarg/SangamGarg/blob/1e427cf99009129a54ed37600dbb26a67c8a6829/githubcoverpage.png)
 <h1 align="center">Hi 👋, I'm Sangam Garg</h1>
-<h3 align="center">Software engineer with 1+ years of experience in software development and with a strong foundation in computer science.
+<h3 align="center">Software engineer with 2+ years of experience in software development and with a strong foundation in computer science.
 Contributed to enterprise-level systems and backend services focused on reliability, security, and efficiency.</h3>
 
 - 🔭 I’m currently working on State Bank of India, CKYC (Central Know Your Customer) Project as a Java Developer : TATA CONSULTANCY SERVICES – Mumbai, India
