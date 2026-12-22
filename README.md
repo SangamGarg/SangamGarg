@@ -7,10 +7,9 @@ Contributed to enterprise-level systems and backend services focused on reliabil
   
 - 📫 How to reach me **sangamgarg17@gmail.com**
 
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1aE2huB2QUgW1b_UA7C9OiSNjQASeg1gt/view?usp=sharing)
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/19u3_ZPJBtABKQljBcckrUB30ZpuXaU-l/view?usp=sharing)
 
 - 📄 Have a look at my portfolio website [Portfolio Website](https://www.sangamgarg.in/)
-
 
 <h3 align="left">Get My Portfolio Application:</h3>
 <p align="left">
